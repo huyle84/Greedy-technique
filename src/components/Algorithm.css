@@ -1,0 +1,130 @@
+.algo-container {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.algo-container.reverse-layout {
+  flex-direction: row-reverse;
+}
+
+.algo-visualizer {
+  flex: 2;
+  min-width: 300px;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.3);
+}
+
+.algo-controls {
+  flex: 1;
+  min-width: 300px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.graph-svg {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+}
+
+.graph-edge {
+  stroke: rgba(255,255,255,0.1);
+  stroke-width: 3;
+  transition: all 0.4s ease;
+}
+
+.graph-edge.active {
+  stroke: var(--primary);
+  stroke-width: 5;
+  filter: drop-shadow(0 0 5px var(--primary));
+}
+
+.graph-edge.rejected {
+  stroke: var(--danger);
+  stroke-dasharray: 5,5;
+  opacity: 0.5;
+}
+
+.edge-weight {
+  fill: var(--text-muted);
+  font-size: 14px;
+  font-weight: bold;
+  text-anchor: middle;
+}
+
+.graph-node {
+  fill: var(--bg-dark);
+  stroke: var(--border);
+  stroke-width: 2;
+  transition: all 0.4s ease;
+}
+
+.graph-node.active {
+  fill: var(--primary);
+  stroke: #fff;
+  filter: drop-shadow(0 0 8px rgba(255, 140, 0, 0.6));
+}
+
+.node-label {
+  fill: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.step-message {
+  margin: 20px 0;
+  padding: 16px;
+  background: rgba(255, 140, 0, 0.1);
+  border-left: 4px solid var(--primary);
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.control-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.control-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Kruskal specific */
+.edge-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.edge-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 6px;
+  font-family: monospace;
+  transition: all 0.3s;
+}
+
+.edge-item.accepted {
+  background: rgba(16, 185, 129, 0.2);
+  border-left: 3px solid var(--success);
+}
+
+.edge-item.rejected {
+  background: rgba(239, 68, 68, 0.2);
+  border-left: 3px solid var(--danger);
+  text-decoration: line-through;
+  opacity: 0.6;
+}

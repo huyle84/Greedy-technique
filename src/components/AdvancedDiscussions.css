@@ -1,0 +1,74 @@
+.discussions-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.discussion-card {
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.discussion-card:hover {
+  transform: translateX(5px);
+  border-left-color: rgba(255, 140, 0, 0.5);
+  background: rgba(26, 29, 36, 0.9);
+}
+
+.discussion-card.active {
+  border-left-color: var(--primary);
+  background: rgba(26, 29, 36, 0.9);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.icon-wrapper {
+  background: rgba(255, 140, 0, 0.1);
+  padding: 12px;
+  border-radius: 12px;
+  display: flex;
+}
+
+.card-header h3 {
+  color: #fff;
+  font-size: 1.25rem;
+}
+
+.card-question {
+  color: var(--text-main);
+  font-size: 1.05rem;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.card-answer-wrapper {
+  overflow: hidden;
+}
+
+.card-answer {
+  display: flex;
+  gap: 12px;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  padding: 16px;
+  border-radius: 8px;
+  color: var(--text-main);
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.card-footer {
+  text-align: right;
+  font-size: 0.9rem;
+  color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
